@@ -7,8 +7,10 @@ spec:
   project: default
   source:
     repoURL: 'https://github.com/kishore5632/my-secret-test.git'
-    targetRevision: master
-    path: '.'
+    targetRevision: master # change to 'master' if your repo uses master
+    path: .
+    plugin:
+      name: sops-plugin
   destination:
     server: 'https://kubernetes.default.svc'
     namespace: default
